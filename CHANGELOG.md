@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This file was started on Januar 28, 2026. Changes prior to this date are not included in the CHANGELOG.
 
+## [v0.20261202.1] - 2026-12-02
+
+### Added
+- Add hw_rescue_device and hw_rescue_bus to the meta schema to support stable device rescue in Nova (osism/openstack-image-manager#1318, contributed by Trygve Vea (@kvisle))
+
+### Dependencies
+- loguru 0.7.3 → 0.8.0 (osism/openstack-image-manager#1322)
+- typer 0.27.3 → 0.29.3 (osism/openstack-image-manager#1323, osism/openstack-image-manager#1327)
+- openstacksdk 4.22.0 → 4.26.0 (osism/openstack-image-manager#1325, osism/openstack-image-manager#1326)
+
 ## [v0.20261111.0] - 2026-11-11
 
 ### Changed
