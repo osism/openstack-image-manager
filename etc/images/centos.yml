@@ -102,14 +102,14 @@ images:
     latest_url: 
       https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-GenericCloud-9-HEREBE\d+\.\dDRAGONS.x86_64.qcow2
     versions:
-      - version: '20261001'
+      - version: '20261209'
         url: 
-          https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-GenericCloud-9-20260930.0.x86_64.qcow2
+          https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-GenericCloud-9-20261208.0.x86_64.qcow2
         mirror_url: 
-          https://nbg1.your-objectstorage.com/osism/openstack-images/centos-stream-9/20261001-centos-stream-9.qcow2
+          https://nbg1.your-objectstorage.com/osism/openstack-images/centos-stream-9/20261209-centos-stream-9.qcow2
         checksum: 
-          sha256:a7f804379970e055d5d5ff408787f0d984b4d640e261473ff58d83561bd19433
-        build_date: 2026-10-01
+          sha256:b66a028bfb1a7381e021a31af56b02749d663043a82552ca0312c54885d80989
+        build_date: 2026-12-09
   - name: CentOS Stream 10
     enable: true
     shortname: centos-stream-10
@@ -139,11 +139,11 @@ images:
     latest_url: 
       https://cloud.centos.org/centos/10-stream/x86_64/images/CentOS-Stream-GenericCloud-10-HEREBE\d+\.\dDRAGONS.x86_64.qcow2
     versions:
-      - version: '20261001'
+      - version: '20261208'
         url: 
-          https://cloud.centos.org/centos/10-stream/x86_64/images/CentOS-Stream-GenericCloud-10-20260930.0.x86_64.qcow2
+          https://cloud.centos.org/centos/10-stream/x86_64/images/CentOS-Stream-GenericCloud-10-20261207.0.x86_64.qcow2
         mirror_url: 
-          https://nbg1.your-objectstorage.com/osism/openstack-images/centos-stream-10/20261001-centos-stream-10.qcow2
+          https://nbg1.your-objectstorage.com/osism/openstack-images/centos-stream-10/20261208-centos-stream-10.qcow2
         checksum: 
-          sha256:42bd0c8f58574c25a549f134887936347d3e38e3401a20388fad532db1a243c0
-        build_date: 2026-10-01
+          sha256:15fb60af0b09b3964c0d33436af46a3ce46b81e6907e8e5ae308914125f7dd9a
+        build_date: 2026-12-08
